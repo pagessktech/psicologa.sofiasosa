@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO & Metadata -->
+    <title>Lic. Sofía R. Sosa — Psicóloga Clínica | Terapia Cognitiva</title>
+    <meta name="description" content="Terapia psicológica cognitiva para adolescentes y adultos con la Lic. Sofía R. Sosa (MP 47980). Acompañamiento profesional presencial y online para tu transformación personal.">
+    <meta name="author" content="Lic. Sofía R. Sosa">
+    <meta name="theme-color" content="#010101">
+    <meta name="keywords" content="psicologa, terapia cognitiva, psicologa clinica, sofia sosa, ansiedad, autoestima, terapia online">
+    
+    <!-- Preconnect & Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- JSON-LD Schema for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalBusiness",
+      "name": "Lic. Sofía R. Sosa - Psicóloga Clínica",
+      "image": "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=800&auto=format&fit=crop",
+      "@id": "",
+      "url": "https://www.sofiasosapsicologa.com",
+      "telephone": "+54-2291-457508",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Consultorio Céntrico",
+        "addressLocality": "Tandil",
+        "postalCode": "B7000",
+        "addressCountry": "AR"
+      },
+      "sameAs": [
+        "https://www.instagram.com/tu_perfil_de_instagram"
+      ],
+      "medicalSpecialty": "Psychiatric",
+      "knowsAbout": "Terapia Cognitiva, Ansiedad, Autoestima, Cambios Vitales",
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "Matrícula Provincial",
+        "value": "MP 47980"
+      }
+    }
+    </script>
+
+    <!-- Embedded CSS -->
+    <style>
+        /* ================================================
+        |  Landing Page - Lic. Sofía R. Sosa           |
+        |  Styles by Senior Web Developer AI           |
+        ================================================ */
+
+        /* ======== 1. Variables & Global Styles ======== */
+        :root {
+            --color-background: #FFFFFF;
+            --color-text: #1a1a1a;
+            --color-primary: #05B3C6;
+            --color-secondary: #4A5DF9;
+            --color-card-bg: #FFFFFF;
+            --color-warm-accent: #bfac91;
+            --color-soft-accent: #667085;
+            --color-border: rgba(0, 0, 0, 0.1);
+            --color-shadow: rgba(5, 179, 198, 0.15);
+            --color-error: #d90429;
+            --color-success: #008000;
+            
+            --font-primary: 'Poppins', sans-serif;
+            --font-secondary: 'Inter', sans-serif;
+
+            --border-radius: 12px;
+            --transition-speed: 0.3s;
+            --section-padding: 6rem;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            font-size: 16px;
+            scroll-behavior: smooth;
+            scroll-padding-top: 5rem;
+        }
+
+        body {
+            background-color: var(--color-background);
+            color: var(--color-text);
+            font-family: var(--font-secondary);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3 {
+            font-family: var(--font-primary);
+            font-weight: 700;
+            line-height: 1.2;
+            color: var(--color-text);
+        }
+
+        a {
+            color: var(--color-primary);
+            text-decoration: none;
+            transition: color var(--transition-speed) ease;
+        }
+
+        a:hover {
+            color: var(--color-secondary);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        :focus-visible {
+            outline: 3px solid var(--color-secondary);
+            outline-offset: 3px;
+            border-radius: 4px;
+        }
+
+        /* ======== 2. Utility & Layout Classes ======== */
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .text-center { text-align: center; }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.8rem 1.75rem;
+            border-radius: var(--border-radius);
+            font-family: var(--font-primary);
+            font-weight: 600;
+            border: 2px solid transparent;
+            cursor: pointer;
+            transition: all var(--transition-speed) ease;
+            text-align: center;
+        }
+
+        .btn--primary {
+            background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
+            color: #FFFFFF;
+            box-shadow: 0 4px 20px var(--color-shadow);
+        }
+
+        .btn--primary:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 6px 25px rgba(5, 179, 198, 0.3);
+            color: #FFFFFF;
+        }
+
+        .btn--secondary {
+            background-color: transparent;
+            border: 1px solid var(--color-border);
+            color: var(--color-text);
+        }
+
+        .btn--secondary:hover {
+            background-color: var(--color-text);
+            color: var(--color-background);
+            border-color: var(--color-text);
+        }
+        
+        .btn--full { width: 100%; }
+
+        .section-title {
+            font-size: clamp(2rem, 5vw, 2.5rem);
+            margin-bottom: 1rem;
+        }
+
+        .section-subtitle, .section-text {
+            max-width: 650px;
+            margin: 0 auto 2rem auto;
+            color: var(--color-soft-accent);
+            font-size: clamp(1rem, 2.5vw, 1.1rem);
+        }
+
+        .scroll-section {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+            will-change: opacity, transform;
+        }
+        .scroll-section.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ======== 3. Header ======== */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 1rem 0;
+            z-index: 1000;
+            transition: background-color var(--transition-speed) ease, border-bottom var(--transition-speed) ease;
+        }
+        .header.scrolled {
+            background-color: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--color-border);
+        }
+        .header__container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .header__logo {
+            font-family: var(--font-primary);
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: var(--color-text);
+        }
+        .header__nav { display: flex; gap: 1.5rem; }
+        .header__nav-link { color: var(--color-text); font-weight: 500; }
+        .header__nav-link--cta {
+            background: var(--color-primary);
+            color: #FFFFFF;
+            padding: 0.4rem 1rem;
+            border-radius: var(--border-radius);
+        }
+        .header__nav-link--cta:hover { color: #FFFFFF; }
+
+        /* ======== 4. Hero Section ======== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: var(--section-padding) 0;
+            position: relative;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: linear-gradient(180deg, rgba(255,255,255,0) 0%, var(--color-background) 100%);
+            z-index: 1;
+        }
+        .hero__container {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .hero__image-container { margin-bottom: 1.5rem; }
+        .hero__image {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 4px solid var(--color-primary);
+            box-shadow: 0 0 30px var(--color-shadow);
+            object-fit: cover;
+        }
+        .hero__title {
+            font-size: clamp(2.2rem, 6vw, 3.5rem);
+            margin-bottom: 0.5rem;
+            max-width: 800px;
+        }
+        .hero__subtitle {
+            font-size: clamp(1.1rem, 3vw, 1.2rem);
+            color: var(--color-soft-accent);
+            max-width: 600px;
+            margin-bottom: 2rem;
+        }
+        .hero__cta-group {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        
+        /* ======== 5. About Section ======== */
+        .about { padding: var(--section-padding) 0; }
+        .about__container {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        .about__image-wrapper {
+            border-radius: var(--border-radius);
+            overflow: hidden;
+        }
+        .about__content .section-title { text-align: left; }
+        .about__content .section-text { margin: 0 0 1.5rem 0; max-width: none; }
+        
+        /* ======== 6. Services Section ======== */
+        .services {
+            padding: var(--section-padding) 0;
+            background-color: #f9f9f9;
+        }
+        .services__grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .service-card {
+            background-color: var(--color-card-bg);
+            padding: 2.5rem 2rem;
+            border-radius: var(--border-radius);
+            border: 1px solid var(--color-border);
+            text-align: center;
+            transition: transform var(--transition-speed) ease, box-shadow var(--transition-speed) ease;
+            will-change: transform, box-shadow;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-color: var(--color-primary);
+        }
+        .service-card__icon { color: var(--color-primary); margin-bottom: 1.5rem; }
+        .service-card__title { font-size: 1.5rem; margin-bottom: 1rem; }
+        .service-card__description { color: var(--color-soft-accent); margin-bottom: 1.5rem; min-height: 80px; }
+        .service-card__duration { display: block; margin-bottom: 1.5rem; font-style: italic; font-size: 0.9rem; color: var(--color-warm-accent); }
+        .service-card .btn { background: #f0f0f0; color: var(--color-text); }
+        .service-card .btn:hover { background: var(--color-primary); color: #FFFFFF; }
+        
+        /* ======== 7. Process Section ======== */
+        .process { padding: var(--section-padding) 0; }
+        .process__steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+            text-align: center;
+        }
+        .process-step__icon { color: var(--color-secondary); margin-bottom: 1.5rem; }
+        .process-step__title { font-size: 1.5rem; margin-bottom: 1rem; }
+        .process-step__description { color: var(--color-soft-accent); }
+
+        /* ======== 8. Testimonials Section ======== */
+        .testimonials { padding: var(--section-padding) 0; background-color: #f9f9f9; }
+        .testimonials__carousel-wrapper {
+            position: relative;
+            margin-top: 3rem;
+        }
+        .carousel__viewport {
+            overflow: hidden;
+            width: 100%;
+        }
+        .carousel__track {
+            display: flex;
+            transition: transform var(--transition-speed) ease-in-out;
+            gap: 2rem; /* Spacing between cards */
+        }
+        .testimonial-card {
+            background-color: var(--color-card-bg);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            border: 1px solid var(--color-border);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            flex-shrink: 0;
+            width: 100%; /* Each slide takes full width on small screens */
+        }
+        .testimonial-card__text { font-style: italic; margin-bottom: 1.5rem; flex-grow: 1; }
+        .testimonial-card__author { display: flex; align-items: center; gap: 1rem; }
+        .testimonial-card__avatar {
+            width: 50px; height: 50px; border-radius: 50%;
+            background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+            color: #FFFFFF; display: grid; place-items: center;
+            font-weight: 700; font-size: 1.5rem; flex-shrink: 0;
+        }
+        .testimonial-card__name { font-weight: 600; }
+        .testimonial-card__rating { color: var(--color-warm-accent); }
+
+        .carousel__button {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: #fff;
+            border: 1px solid var(--color-border);
+            border-radius: 50%;
+            width: 44px;
+            height: 44px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-text);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: all var(--transition-speed) ease;
+            z-index: 10;
+        }
+        .carousel__button:hover {
+            background-color: var(--color-primary);
+            color: #fff;
+        }
+        .carousel__button.is-hidden {
+            display: none;
+        }
+        .carousel__button--left { left: -22px; }
+        .carousel__button--right { right: -22px; }
+
+        .carousel__nav {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 2rem;
+        }
+        .carousel__dot {
+            border: none;
+            background-color: #ddd;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            cursor: pointer;
+            padding: 0;
+            transition: background-color var(--transition-speed) ease;
+        }
+        .carousel__dot.current-slide {
+            background-color: var(--color-primary);
+        }
+
+        /* ======== 9. FAQ Section ======== */
+        .faq { padding: var(--section-padding) 0; }
+        .faq__container { max-width: 800px; }
+        .faq__accordion { margin-top: 3rem; border-top: 1px solid var(--color-border); }
+        .faq__item { border-bottom: 1px solid var(--color-border); }
+        .faq__question {
+            width: 100%; display: flex; justify-content: space-between; align-items: center;
+            padding: 1.5rem 0; font-size: 1.2rem; font-weight: 600; cursor: pointer;
+            background: none; border: none; color: var(--color-text); text-align: left;
+        }
+        .faq__icon { transition: transform var(--transition-speed) ease; flex-shrink: 0; margin-left: 1rem; }
+        .faq__answer { overflow: hidden; max-height: 0; transition: max-height 0.5s ease-out, padding 0.5s ease-out; }
+        .faq__answer p { padding-bottom: 1.5rem; color: var(--color-soft-accent); }
+        .faq__item[open] .faq__icon { transform: rotate(180deg); }
+
+        /* ======== 10. Contact Section ======== */
+        .contact { padding: var(--section-padding) 0; }
+        .contact__container {
+            display: grid; grid-template-columns: 1fr 1fr;
+            gap: 4rem; align-items: flex-start;
+        }
+        .contact__info .section-title { text-align: left; }
+        .contact__buttons { display: flex; gap: 1rem; margin-top: 2rem; flex-wrap: wrap; }
+        .contact__map { margin-top: 2rem; border-radius: var(--border-radius); overflow: hidden; }
+        .contact__map p { margin-bottom: 0.5rem; }
+        .contact__form { background-color: var(--color-card-bg); padding: 2.5rem; border-radius: var(--border-radius); box-shadow: 0 4px 25px rgba(0,0,0,0.08); }
+        .form-group { margin-bottom: 1.5rem; }
+        .form-group label { display: block; margin-bottom: 0.5rem; font-weight: 500; }
+        .form-group input, .form-group textarea, .form-group select {
+            width: 100%; padding: 0.8rem 1rem; border-radius: 8px;
+            border: 1px solid var(--color-border); background-color: #f9f9f9;
+            color: var(--color-text); font-family: inherit; font-size: 1rem;
+            transition: border-color var(--transition-speed) ease, box-shadow var(--transition-speed) ease;
+        }
+        .form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+            outline: none; border-color: var(--color-primary);
+            box-shadow: 0 0 10px var(--color-shadow);
+        }
+        .form-privacy { font-size: 0.8rem; color: var(--color-soft-accent); margin: 1.5rem 0; text-align: center; }
+        .form-error-message { color: var(--color-error); font-size: 0.8rem; margin-top: 0.25rem; display: none; }
+        .form-status-message { text-align: center; margin-top: 1rem; font-weight: 500; }
+        .form-status-message.success { color: var(--color-success); }
+        .form-status-message.error { color: var(--color-error); }
+        
+        /* ======== 11. Footer ======== */
+        .footer { padding: 3rem 0; background-color: #f9f9f9; border-top: 1px solid var(--color-border); }
+        .footer__container {
+            display: flex; justify-content: space-between; align-items: center;
+            flex-wrap: wrap; gap: 1.5rem; text-align: center;
+        }
+        .footer__info, .footer__social, .footer__legal { flex: 1 1 300px; }
+        .footer__social a { color: var(--color-soft-accent); }
+        .footer__social a:hover { color: var(--color-primary); }
+        .footer__legal { font-size: 0.9rem; color: var(--color-soft-accent); }
+        .footer__legal a { color: var(--color-soft-accent); text-decoration: underline; }
+
+        /* ======== 12. Modal ======== */
+        .modal { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 2000; display: flex; align-items: center; justify-content: center; opacity: 0; visibility: hidden; transition: opacity var(--transition-speed) ease, visibility var(--transition-speed) ease; }
+        .modal.is-open { opacity: 1; visibility: visible; }
+        .modal__overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); backdrop-filter: blur(5px); cursor: pointer; }
+        .modal__content { position: relative; z-index: 1; background-color: var(--color-background); padding: 3rem; border-radius: var(--border-radius); max-width: 600px; width: 90%; transform: scale(0.95); transition: transform var(--transition-speed) ease; }
+        .modal.is-open .modal__content { transform: scale(1); }
+        .modal__close-btn { position: absolute; top: 1rem; right: 1rem; background: none; border: none; color: var(--color-text); font-size: 2rem; cursor: pointer; }
+        .modal__list { list-style: none; margin-top: 2rem; }
+        .modal__list li { padding: 0.5rem 0; border-bottom: 1px solid var(--color-border); }
+        .modal__list li:last-child { border-bottom: none; }
+
+        /* ======== 13. Responsive Styles ======== */
+        @media (min-width: 768px) {
+            .testimonial-card {
+                width: calc(50% - 1rem); /* 2 cards visible */
+            }
+        }
+        @media (min-width: 992px) {
+            .testimonial-card {
+                width: calc(33.333% - 1.34rem); /* 3 cards visible */
+            }
+        }
+        @media (max-width: 992px) {
+            .about__container, .contact__container { grid-template-columns: 1fr; }
+            .about__image-wrapper { max-height: 400px; width: 100%; object-fit: cover; }
+        }
+        @media (max-width: 768px) {
+            html { font-size: 15px; }
+            :root { --section-padding: 4rem; }
+            .header__nav { display: none; /* Mobile menu would be added here */ }
+            .hero__title { font-size: 2.2rem; }
+            .footer__container { flex-direction: column; }
+        }
+
+    </style>
+</head>
+<body>
+
+    <header class="header" id="main-header">
+        <div class="container header__container">
+            <a href="#" class="header__logo" aria-label="Inicio - Lic. Sofía R. Sosa">Lic. Sofía R. Sosa</a>
+            <nav class="header__nav">
+                <a href="#about" class="header__nav-link">Sobre mí</a>
+                <a href="#services" class="header__nav-link">Servicios</a>
+                <a href="#faq" class="header__nav-link">Preguntas</a>
+                <a href="#contact" class="header__nav-link header__nav-link--cta">Agendar</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ======== Hero Section ======== -->
+        <section class="hero">
+            <div class="container hero__container">
+                <div class="hero__image-container">
+                    <img 
+                        src="https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=400&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" 
+                        alt="Retrato de la Licenciada Sofía R. Sosa" 
+                        class="hero__image">
+                </div>
+                <h1 class="hero__title">Lic. Sofía R. Sosa — Psicóloga Clínica</h1>
+                <p class="hero__subtitle">Terapia Cognitiva — presencial y online. Acompaño tu proceso de autoconocimiento y transformación personal.</p>
+                <div class="hero__cta-group">
+                    <a href="https://wa.me/542291457508" target="_blank" class="btn btn--primary" id="whatsapp-cta">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                        Agendá por WhatsApp
+                    </a>
+                    <a href="#services" class="btn btn--secondary">Conocé mis servicios</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======== About Section ======== -->
+        <section id="about" class="about scroll-section">
+            <div class="container about__container">
+                <div class="about__image-wrapper">
+                    <img 
+                        src="https://images.unsplash.com/photo-1578847954932-b22345ac3e48?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" 
+                        alt="Un espacio de consultorio tranquilo y profesional, con dos sillones y una planta." 
+                        class="about__image"
+                        loading="lazy">
+                </div>
+                <div class="about__content">
+                    <h2 class="section-title">Un espacio seguro para tu bienestar</h2>
+                    <p class="section-text">
+                        Soy <strong>Lic. Sofía R. Sosa (MP 47980)</strong>. Trabajo desde un enfoque cognitivo integrativo con adolescentes y adultos, ofreciendo un espacio seguro y práctico para abordar ansiedad, autoestima y cambios vitales.
+                    </p>
+                    <p class="section-text">
+                        Mi objetivo es brindarte herramientas concretas que puedas aplicar en tu día a día, fomentando tu autonomía y crecimiento personal en un marco de empatía y confidencialidad.
+                    </p>
+                    <button id="cv-modal-btn" class="btn btn--secondary" aria-haspopup="dialog" aria-expanded="false">
+                        Ver CV / Formación
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======== Services Section ======== -->
+        <section id="services" class="services scroll-section">
+            <div class="container">
+                <h2 class="section-title text-center">Acompañamiento a tu medida</h2>
+                <p class="section-subtitle text-center">Descubrí las modalidades de terapia que ofrezco.</p>
+                <div class="services__grid">
+                    <div class="service-card">
+                        <div class="service-card__icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div>
+                        <h3 class="service-card__title">Terapia Individual Presencial</h3>
+                        <p class="service-card__description">Un espacio confidencial y cercano en consultorio para profundizar en tus objetivos personales.</p>
+                        <span class="service-card__duration">Sesiones de 45-60 min.</span>
+                        <a href="#contact" class="btn">Reservar</a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-card__icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+                        <h3 class="service-card__title">Terapia Online</h3>
+                        <p class="service-card__description">La misma calidad terapéutica desde la comodidad de tu hogar, con total flexibilidad.</p>
+                        <span class="service-card__duration">Sesiones de 45-60 min.</span>
+                        <a href="#contact" class="btn">Reservar</a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-card__icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+                        <h3 class="service-card__title">Talleres y Grupos</h3>
+                        <p class="service-card__description">Espacios de crecimiento compartido para abordar temáticas específicas en un entorno de apoyo.</p>
+                        <span class="service-card__duration">Consultar disponibilidad.</span>
+                        <a href="#contact" class="btn">Consultar</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======== How It Works Section ======== -->
+        <section id="process" class="process scroll-section">
+            <div class="container">
+                <h2 class="section-title text-center">Un proceso claro y efectivo</h2>
+                <div class="process__steps">
+                    <div class="process-step">
+                        <div class="process-step__icon"><svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
+                        <h3 class="process-step__title">1. Evaluación Inicial</h3>
+                        <p class="process-step__description">Una primera conversación para conocernos, comprender tus necesidades y definir juntos los objetivos del proceso.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-step__icon"><svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15.5 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V8.5L15.5 3Z"/><path d="M15 3v6h6"/><path d="M10 16s.8-1.4 2-2 2.7-1.3 4-1"/></svg></div>
+                        <h3 class="process-step__title">2. Plan Personalizado</h3>
+                        <p class="process-step__description">Diseñamos un plan de trabajo adaptado a vos, utilizando técnicas y estrategias del enfoque cognitivo.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-step__icon"><svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+                        <h3 class="process-step__title">3. Herramientas y Seguimiento</h3>
+                        <p class="process-step__description">Te acompaño en la aplicación de herramientas prácticas, evaluando el progreso y ajustando el plan según sea necesario.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======== Testimonials Section ======== -->
+        <section id="testimonials" class="testimonials scroll-section">
+            <div class="container">
+                <h2 class="section-title text-center">Historias de transformación</h2>
+                <div class="testimonials__carousel-wrapper">
+                    <div class="carousel__viewport">
+                        <div class="carousel__track">
+                            <div class="testimonial-card">
+                                <p class="testimonial-card__text">"Sofía me brindó herramientas que realmente pude usar. Su calidez y profesionalismo hicieron toda la diferencia en mi proceso."</p>
+                                <div class="testimonial-card__author"><div class="testimonial-card__avatar">M</div><div class="testimonial-card__info"><span class="testimonial-card__name">M.G.</span><div class="testimonial-card__rating" aria-label="5 de 5 estrellas">★★★★★</div></div></div>
+                            </div>
+                            <div class="testimonial-card">
+                                <p class="testimonial-card__text">"La terapia online superó mis expectativas. Encontré un espacio de escucha y contención fundamental para una etapa de muchos cambios."</p>
+                                <div class="testimonial-card__author"><div class="testimonial-card__avatar">J</div><div class="testimonial-card__info"><span class="testimonial-card__name">J.P.</span><div class="testimonial-card__rating" aria-label="5 de 5 estrellas">★★★★★</div></div></div>
+                            </div>
+                            <div class="testimonial-card">
+                                <p class="testimonial-card__text">"Gracias al acompañamiento de Sofía logré entender y manejar mi ansiedad. Un antes y un después en mi calidad de vida."</p>
+                                <div class="testimonial-card__author"><div class="testimonial-card__avatar">A</div><div class="testimonial-card__info"><span class="testimonial-card__name">A.R.</span><div class="testimonial-card__rating" aria-label="5 de 5 estrellas">★★★★★</div></div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel__button carousel__button--left" aria-label="Testimonio anterior">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                    </button>
+                    <button class="carousel__button carousel__button--right" aria-label="Siguiente testimonio">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                    </button>
+                    <div class="carousel__nav">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======== FAQ Section ======== -->
+        <section id="faq" class="faq scroll-section">
+            <div class="container faq__container">
+                <h2 class="section-title text-center">Preguntas Frecuentes</h2>
+                <div class="faq__accordion">
+                    <details class="faq__item">
+                        <summary class="faq__question">
+                            <span>¿Atendés por obras sociales o prepagas?</span>
+                            <svg class="faq__icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </summary>
+                        <div class="faq__answer"><p>Actualmente trabajo de forma particular. Emito facturas para que puedas solicitar el reintegro en tu obra social o prepaga, según la cobertura de tu plan.</p></div>
+                    </details>
+                    <details class="faq__item">
+                        <summary class="faq__question">
+                            <span>¿Cómo es una sesión online?</span>
+                            <svg class="faq__icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </summary>
+                        <div class="faq__answer"><p>Las sesiones online se realizan por videollamada a través de una plataforma segura (como Google Meet). Solo necesitás un dispositivo con conexión a internet y un espacio privado y tranquilo.</p></div>
+                    </details>
+                    <details class="faq__item">
+                        <summary class="faq__question">
+                            <span>¿Cuáles son las formas de pago?</span>
+                            <svg class="faq__icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </summary>
+                        <div class="faq__answer"><p>Acepto pagos por transferencia bancaria y Mercado Pago. El pago se realiza antes de cada sesión para confirmar el turno.</p></div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======== Contact Section ======== -->
+        <section id="contact" class="contact scroll-section">
+            <div class="container contact__container">
+                <div class="contact__info">
+                    <h2 class="section-title">¿Listo/a para empezar?</h2>
+                    <p class="section-text">Contactame para coordinar una primera entrevista. Podés hacerlo directamente por WhatsApp o completando el formulario.</p>
+                    <div class="contact__buttons">
+                        <a href="https://wa.me/542291457508" target="_blank" class="btn btn--primary">
+                           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                            Enviar WhatsApp
+                        </a>
+                        <a href="tel:+542291457508" class="btn btn--secondary">Llamar ahora</a>
+                    </div>
+                    <div class="contact__map">
+                        <p><strong>Consultorio presencial:</strong> Tandil, Buenos Aires.</p>
+                        <img src="https://images.unsplash.com/photo-1594398932026-f76194a0a6b3?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Mapa indicando la ubicación del consultorio en Tandil" loading="lazy">
+                    </div>
+                </div>
+                <form id="contact-form" class="contact__form" novalidate>
+                    <div class="form-group">
+                        <label for="name">Nombre</label>
+                        <input type="text" id="name" name="name" required placeholder="Tu nombre completo">
+                        <span class="form-error-message" aria-live="polite"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-info">Email o Teléfono</label>
+                        <input type="text" id="contact-info" name="contact-info" required placeholder="Donde prefieras que te contacte">
+                        <span class="form-error-message" aria-live="polite"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensaje</label>
+                        <textarea id="message" name="message" rows="4" required placeholder="Contame brevemente el motivo de tu consulta..."></textarea>
+                        <span class="form-error-message" aria-live="polite"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="schedule">Preferencia horaria</label>
+                        <select id="schedule" name="schedule">
+                            <option value="">Indiferente</option>
+                            <option value="morning">Mañana</option>
+                            <option value="afternoon">Tarde</option>
+                        </select>
+                    </div>
+                    <p class="form-privacy">Al enviar, aceptás que te contacte por los medios provistos. Tu información es confidencial.</p>
+                    <button type="submit" class="btn btn--primary btn--full">Enviar consulta</button>
+                    <p id="form-status" class="form-status-message" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__info">
+                <p><strong>Lic. Sofía R. Sosa</strong></p>
+                <p>Psicóloga Clínica | MP 47980</p>
+            </div>
+            <div class="footer__social">
+                <a href="https://www.instagram.com/tu_perfil_de_instagram" target="_blank" aria-label="Perfil de Instagram">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                </a>
+            </div>
+            <div class="footer__legal">
+                <p>© <span id="current-year"></span> | Todos los derechos reservados.</p>
+                <a href="#">Aviso de Privacidad</a>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- CV Modal -->
+    <div id="cv-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+        <div class="modal__overlay" tabindex="-1" data-close-modal></div>
+        <div class="modal__content">
+            <button id="modal-close-btn" class="modal__close-btn" aria-label="Cerrar ventana" data-close-modal>&times;</button>
+            <h2 id="modal-title" class="section-title">Formación y Trayectoria</h2>
+            <ul class="modal__list">
+                <li><strong>Licenciatura en Psicología</strong> - Universidad de Referencia</li>
+                <li><strong>Posgrado en Terapia Cognitivo-Conductual</strong> - Institución de Referencia</li>
+                <li><strong>Formación en Terapias de Tercera Generación (ACT, DBT)</strong></li>
+                <li>Experiencia en clínica de adolescentes y adultos</li>
+                <li>Participación en congresos nacionales sobre salud mental</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Embedded JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // 1. Header Scroll Effect
+            const header = document.getElementById('main-header');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            });
+
+            // 2. Animate sections on scroll
+            const sections = document.querySelectorAll('.scroll-section');
+            const observer = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+            sections.forEach(section => observer.observe(section));
+
+            // 3. CV Modal Logic
+            const modal = document.getElementById('cv-modal');
+            const openModalBtn = document.getElementById('cv-modal-btn');
+            const closeTriggers = modal.querySelectorAll('[data-close-modal]');
+            const openModal = () => {
+                modal.hidden = false;
+                document.body.style.overflow = 'hidden';
+                modal.classList.add('is-open');
+                modal.querySelector('.modal__content').focus();
+            };
+            const closeModal = () => {
+                modal.classList.remove('is-open');
+                document.body.style.overflow = '';
+                // Allow animation to finish before hiding
+                setTimeout(() => { modal.hidden = true; }, 300);
+            };
+            openModalBtn.addEventListener('click', openModal);
+            closeTriggers.forEach(trigger => trigger.addEventListener('click', closeModal));
+            window.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && modal.classList.contains('is-open')) {
+                    closeModal();
+                }
+            });
+
+            // 4. Testimonials Carousel Logic
+            const carouselTrack = document.querySelector('.carousel__track');
+            if (carouselTrack) {
+                const slides = Array.from(carouselTrack.children);
+                const nextButton = document.querySelector('.carousel__button--right');
+                const prevButton = document.querySelector('.carousel__button--left');
+                const dotsNav = document.querySelector('.carousel__nav');
+                
+                // Create dots based on number of slides
+                slides.forEach((slide, index) => {
+                    const dot = document.createElement('button');
+                    dot.classList.add('carousel__dot');
+                    if (index === 0) dot.classList.add('current-slide');
+                    dot.setAttribute('aria-label', `Ir al testimonio ${index + 1}`);
+                    dotsNav.appendChild(dot);
+                });
+                
+                const dots = Array.from(dotsNav.children);
+
+                const getSlidesToShow = () => {
+                    if (window.innerWidth >= 992) return 3;
+                    if (window.innerWidth >= 768) return 2;
+                    return 1;
+                };
+
+                let currentIndex = 0;
+
+                const moveToSlide = (index) => {
+                    const slideWidth = slides[0].offsetWidth;
+                    const gap = parseInt(window.getComputedStyle(carouselTrack).gap);
+                    const totalWidthPerSlide = slideWidth + gap;
+                    
+                    carouselTrack.style.transform = 'translateX(-' + (totalWidthPerSlide * index) + 'px)';
+                    
+                    dots.forEach((dot, dotIndex) => {
+                        dot.classList.toggle('current-slide', dotIndex === index);
+                    });
+                    
+                    currentIndex = index;
+                    updateButtons();
+                };
+
+                const updateButtons = () => {
+                    const slidesToShow = getSlidesToShow();
+                    prevButton.classList.toggle('is-hidden', currentIndex === 0);
+                    nextButton.classList.toggle('is-hidden', currentIndex >= slides.length - slidesToShow);
+                };
+
+                nextButton.addEventListener('click', e => {
+                    const slidesToShow = getSlidesToShow();
+                    if(currentIndex < slides.length - slidesToShow) {
+                        moveToSlide(currentIndex + 1);
+                    }
+                });
+
+                prevButton.addEventListener('click', e => {
+                    if (currentIndex > 0) {
+                        moveToSlide(currentIndex - 1);
+                    }
+                });
+                
+                dotsNav.addEventListener('click', e => {
+                    const targetDot = e.target.closest('button.carousel__dot');
+                    if (!targetDot) return;
+                    
+                    const targetIndex = dots.findIndex(dot => dot === targetDot);
+                    const slidesToShow = getSlidesToShow();
+
+                    // Ensure we don't move to an index that shows empty space
+                    const maxIndex = slides.length - slidesToShow;
+                    const correctedIndex = Math.min(targetIndex, maxIndex);
+
+                    moveToSlide(correctedIndex);
+                });
+
+                // Recalculate on resize
+                let resizeTimeout;
+                window.addEventListener('resize', () => {
+                    clearTimeout(resizeTimeout);
+                    resizeTimeout = setTimeout(() => {
+                        moveToSlide(0); // Reset to first slide to avoid layout issues
+                    }, 200);
+                });
+
+                // Initial setup
+                moveToSlide(0);
+            }
+
+            // 5. Contact Form Validation
+            const form = document.getElementById('contact-form');
+            const formStatus = document.getElementById('form-status');
+
+            const validateField = (field) => {
+                const errorMsg = field.parentElement.querySelector('.form-error-message');
+                let isValid = true;
+                if (field.value.trim() === '') {
+                    errorMsg.textContent = 'Este campo es obligatorio.';
+                    isValid = false;
+                } else if (field.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(field.value)) {
+                    errorMsg.textContent = 'Por favor, ingresá un email válido.';
+                    isValid = false;
+                } else {
+                    errorMsg.textContent = '';
+                }
+                errorMsg.style.display = isValid ? 'none' : 'block';
+                return isValid;
+            };
+
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const fields = form.querySelectorAll('[required]');
+                let isFormValid = true;
+                fields.forEach(field => {
+                    if (!validateField(field)) {
+                        isFormValid = false;
+                    }
+                });
+
+                if (isFormValid) {
+                    formStatus.textContent = 'Enviando...';
+                    formStatus.className = 'form-status-message';
+                    
+                    // --- Simulate API call ---
+                    setTimeout(() => {
+                        formStatus.textContent = '¡Gracias! Tu mensaje fue enviado con éxito. Te contactaré a la brevedad.';
+                        formStatus.classList.add('success');
+                        form.reset();
+                        form.querySelector('button[type="submit"]').disabled = true;
+                    }, 1000);
+                } else {
+                    formStatus.textContent = 'Por favor, corregí los errores en el formulario.';
+                    formStatus.className = 'form-status-message error';
+                }
+            });
+            
+            // 6. Update current year in footer
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        });
+    </script>
+</body>
+</html>
+
